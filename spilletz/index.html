@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Politique de confidentialité — Spilletz</title>
   <meta name="description" content="Politique de confidentialité de l'application Spilletz.">
+  <link rel="alternate" hreflang="fr" href="./">
+  <link rel="alternate" hreflang="en" href="en/">
   <style>
     :root { color-scheme: light; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #182033; background: #f6f8fc; }
     * { box-sizing: border-box; }
@@ -16,49 +18,71 @@
     ul { margin: .75rem 0; padding-left: 1.35rem; color: #3f4b60; line-height: 1.7; }
     .updated { color: #62708a; }
     a { color: #1745a7; }
+    .language-switcher { display: flex; flex-wrap: wrap; gap: .35rem; width: fit-content; max-width: 100%; margin-bottom: 1.75rem; padding: .3rem; border: 1px solid #e2e7f0; border-radius: .75rem; background: #f6f8fc; }
+    .language-switcher a { display: block; padding: .6rem .9rem; border-radius: .5rem; font-size: .95rem; font-weight: 600; text-decoration: none; }
+    .language-switcher a[aria-current="page"] { color: #fff; background: #2056c9; }
+    .language-switcher a:hover { text-decoration: underline; text-underline-offset: .2em; }
+    a:focus-visible { outline: 3px solid #2056c9; outline-offset: 3px; }
   </style>
 </head>
 <body>
   <main>
+    <nav class="language-switcher" aria-label="Langue de la politique">
+      <a href="./" lang="fr" hreflang="fr" aria-current="page">Français</a>
+      <a href="en/" lang="en" hreflang="en">English</a>
+    </nav>
     <h1>Politique de confidentialité — Spilletz</h1>
-    <p class="updated">Dernière mise à jour : 17 novembre 2026</p>
+    <p class="updated">Dernière mise à jour : 29 novembre 2026</p>
 
-    <p>Spilletz est une application développée par Yassdev81 pour apprendre le luxembourgeois. Cette politique explique comment l’application utilise les données sur Android, iOS et les montres connectées compatibles.</p>
+    <p>Spilletz est une application gratuite et sans publicité, développée par Yassdev81 pour apprendre le luxembourgeois.</p>
+    <p>Le respect de votre vie privée fait partie des principes de l’application. Cette politique explique comment les données sont utilisées sur Android, iOS et les montres connectées compatibles.</p>
 
-    <h2>1. Données enregistrées sur vos appareils</h2>
-    <p>Spilletz peut enregistrer vos mots et phrases favoris, vos préférences d’apprentissage et les réglages de l’application sur votre appareil.</p>
-    <p>Vous pouvez utiliser Spilletz sans créer de compte. Spilletz ne dispose pas de serveur destiné à stocker vos favoris ou vos préférences. Les échanges entre le téléphone et la montre sont décrits à la section 5. Les sauvegardes du système sont décrites à la section 7.</p>
+    <h2>1. Confidentialité et stockage local des données</h2>
+    <p>Spilletz ne collecte pas vos données d’apprentissage et ne les transmet pas au développeur. Aucun compte utilisateur n’est nécessaire pour utiliser l’application.</p>
+    <p>Vos favoris, vos préférences d’apprentissage et les réglages de l’application sont enregistrés localement sur votre appareil afin de personnaliser votre expérience.</p>
+    <p>Spilletz ne dispose d’aucun serveur destiné à stocker ces informations. Elles restent sur vos appareils, sous réserve des fonctionnalités de synchronisation et de sauvegarde décrites dans cette politique.</p>
 
-    <h2>2. Publicité et utilisation des données</h2>
-    <p>Spilletz ne contient pas de publicité et n’intègre pas d’outil de suivi du comportement des utilisateurs. L’application n’utilise pas vos données d’apprentissage à des fins publicitaires ou de profilage et ne vend pas vos données personnelles.</p>
-    <p>Certaines fonctions de prononciation peuvent faire appel à des services externes.</p>
+    <h2>2. Publicité et suivi des utilisateurs</h2>
+    <p>Spilletz ne contient aucune publicité et n’intègre aucun outil de suivi du comportement des utilisateurs.</p>
+    <p>Vos données ne sont pas utilisées à des fins publicitaires, commerciales ou de profilage et ne sont pas revendues.</p>
+    <p>Certaines fonctionnalités de prononciation peuvent toutefois nécessiter l’utilisation de services externes, comme expliqué ci-dessous.</p>
 
     <h2>3. Enregistrements audio externes</h2>
-    <p>Pour vous faire entendre la prononciation d’un mot ou d’une phrase, Spilletz peut utiliser un enregistrement audio ou la synthèse vocale, selon les ressources disponibles et les réglages de votre appareil. Les enregistrements audio peuvent provenir de services linguistiques externes, dont le Lëtzebuerger Online Dictionnaire (LOD).</p>
-    <p>Quand l’application demande un enregistrement externe, le serveur qui l’héberge peut recevoir l’adresse IP utilisée pour la connexion, l’heure de la demande et la référence de l’enregistrement demandé. Le fournisseur traite ces informations selon sa propre politique de confidentialité.</p>
+    <p>Pour vous permettre d’écouter la prononciation de mots et de phrases en luxembourgeois, Spilletz peut utiliser des enregistrements audio provenant de ressources linguistiques externes, notamment du Lëtzebuerger Online Dictionnaire (LOD).</p>
+    <p>Lorsqu’un enregistrement externe est demandé, le serveur qui l’héberge peut recevoir certaines informations techniques liées à la connexion, telles que votre adresse IP, l’heure de la demande et la référence de l’enregistrement.</p>
+    <p>Ces informations sont traitées par le fournisseur du service selon sa propre politique de confidentialité.</p>
+    <p>Les connexions aux ressources audio externes utilisent le protocole sécurisé HTTPS.</p>
 
     <h2>4. Synthèse vocale</h2>
-    <p>Spilletz peut utiliser le moteur de synthèse vocale de votre appareil pour prononcer des mots ou des phrases. Selon le moteur et vos réglages, la voix peut être générée sur votre appareil ou par un service externe. Dans ce dernier cas, le service peut recevoir le mot ou la phrase à prononcer. Le traitement de ces données dépend du moteur utilisé et de la politique de confidentialité de son fournisseur.</p>
+    <p>Spilletz peut également utiliser le moteur de synthèse vocale de votre appareil pour prononcer des mots ou des phrases.</p>
+    <p>Selon le moteur utilisé et les réglages de votre appareil, la prononciation peut être générée localement ou par un service externe.</p>
+    <p>Dans ce dernier cas, le mot ou la phrase à prononcer peut être transmis au fournisseur du service. Le traitement de ces informations dépend de sa propre politique de confidentialité.</p>
 
     <h2>5. Montres connectées et synchronisation</h2>
-    <p>Spilletz peut fonctionner sur une montre connectée compatible, notamment sous Wear OS. Lorsque la synchronisation est activée, le téléphone et la montre peuvent échanger des favoris et les informations nécessaires à leur affichage. Cet échange permet d’utiliser ces fonctions sur vos appareils.</p>
+    <p>Spilletz est compatible avec certaines montres connectées, notamment celles fonctionnant sous Wear OS.</p>
+    <p>Lorsque la synchronisation est activée, votre téléphone et votre montre peuvent échanger vos favoris ainsi que les informations nécessaires au fonctionnement des fonctionnalités associées.</p>
+    <p>Cette synchronisation ne nécessite aucun serveur de stockage propre à Spilletz.</p>
 
     <h2>6. Widgets</h2>
-    <p>Sur les plateformes compatibles, les widgets de Spilletz peuvent afficher des mots, des phrases ou des favoris disponibles dans l’application.</p>
+    <p>Sur les appareils compatibles, les widgets de Spilletz permettent d’afficher des mots, des phrases ou des favoris directement depuis les contenus disponibles dans l’application.</p>
 
-    <h2>7. Conservation et suppression des données</h2>
-    <p>Vos favoris et vos préférences sont conservés sur vos appareils. Selon vos réglages, votre système d’exploitation peut en conserver une copie dans une sauvegarde.</p>
-    <p>Vous pouvez supprimer les données locales de Spilletz avec les options disponibles sur votre appareil ou en désinstallant l’application. Les sauvegardes peuvent être conservées séparément. Vous pouvez les gérer dans les réglages de sauvegarde de votre appareil.</p>
-    <p>Les connexions aux ressources audio externes utilisent HTTPS.</p>
+    <h2>7. Conservation, sauvegarde et suppression des données</h2>
+    <p>Vos favoris, vos préférences et vos réglages sont conservés localement sur vos appareils.</p>
+    <p>Selon la configuration de votre appareil, votre système d’exploitation peut inclure ces informations dans ses sauvegardes.</p>
+    <p>Vous pouvez supprimer les données locales de Spilletz depuis les réglages de votre appareil ou en désinstallant l’application.</p>
+    <p>Les éventuelles sauvegardes sont gérées séparément par votre système d’exploitation et peuvent être consultées ou supprimées depuis les réglages correspondants.</p>
 
     <h2>8. Services tiers</h2>
-    <p>Les fournisseurs de ressources audio, les moteurs de synthèse vocale et les services du système d’exploitation peuvent appliquer leurs propres politiques de confidentialité aux données qu’ils traitent.</p>
+    <p>Les fournisseurs de ressources audio, les moteurs de synthèse vocale et les services du système d’exploitation peuvent traiter certaines informations nécessaires à leur fonctionnement.</p>
+    <p>Ces services sont soumis à leurs propres politiques de confidentialité.</p>
 
-    <h2>9. Modifications de cette politique</h2>
-    <p>Cette politique peut évoluer si les fonctionnalités de Spilletz changent ou si de nouveaux services sont intégrés. La date affichée en haut de cette page indique la dernière mise à jour.</p>
+    <h2>9. Évolution de cette politique</h2>
+    <p>Spilletz est un projet qui continue d’évoluer. Cette politique de confidentialité pourra être mise à jour en fonction des nouvelles fonctionnalités ou des services intégrés à l’application.</p>
+    <p>La date indiquée en haut de cette page correspond à sa dernière mise à jour.</p>
 
     <h2>10. Contact</h2>
-    <p>Pour toute question sur cette politique, écrivez à l’équipe Spilletz à l’adresse <a href="mailto:ccartodo@gmail.com">ccartodo@gmail.com</a>.</p>
+    <p>Pour toute question concernant la confidentialité ou l’utilisation de vos données dans Spilletz, vous pouvez contacter le développeur à l’adresse suivante :</p>
+    <p><a href="mailto:ccartodo@gmail.com">ccartodo@gmail.com</a></p>
   </main>
 </body>
 </html>
