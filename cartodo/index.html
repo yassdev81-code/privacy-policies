@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Politique de confidentialité — CarTodo</title>
   <meta name="description" content="Politique de confidentialité de l'application CarTodo.">
+  <link rel="alternate" hreflang="fr" href="./">
+  <link rel="alternate" hreflang="en" href="en/">
   <style>
     :root { color-scheme: light; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #182033; background: #f6f8fc; }
     * { box-sizing: border-box; }
@@ -16,12 +18,21 @@
     ul { margin: .75rem 0; padding-left: 1.35rem; color: #3f4b60; line-height: 1.7; }
     .updated { color: #62708a; }
     a { color: #1745a7; }
+    .language-switcher { display: flex; flex-wrap: wrap; gap: .35rem; width: fit-content; max-width: 100%; margin-bottom: 1.75rem; padding: .3rem; border: 1px solid #e2e7f0; border-radius: .75rem; background: #f6f8fc; }
+    .language-switcher a { display: block; padding: .6rem .9rem; border-radius: .5rem; font-size: .95rem; font-weight: 600; text-decoration: none; }
+    .language-switcher a[aria-current="page"] { color: #fff; background: #2056c9; }
+    .language-switcher a:hover { text-decoration: underline; text-underline-offset: .2em; }
+    a:focus-visible { outline: 3px solid #2056c9; outline-offset: 3px; }
   </style>
 </head>
 <body>
   <main>
+    <nav class="language-switcher" aria-label="Langue de la politique">
+      <a href="./" lang="fr" hreflang="fr" aria-current="page">Français</a>
+      <a href="en/" lang="en" hreflang="en">English</a>
+    </nav>
     <h1>Politique de confidentialité — CarTodo</h1>
-    <p class="updated">Dernière mise à jour : 20 septembre 2026</p>
+    <p class="updated">Dernière mise à jour : 29 novembre 2026</p>
 
     <p>CarTodo est une application de gestion de tâches développée par Yassdev81.</p>
     <p>Cette politique explique comment CarTodo traite vos données.</p>
