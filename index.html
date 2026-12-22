@@ -6,27 +6,76 @@
   <title>Politiques de confidentialité</title>
   <meta name="description" content="Politiques de confidentialité des applications de Yassdev81.">
   <style>
-    :root { color-scheme: light; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #182033; background: #f6f8fc; }
+    :root { color-scheme: light; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #182033; background: #f5f7fb; }
     * { box-sizing: border-box; }
-    body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 2rem 1.25rem; }
-    main { width: min(100%, 44rem); background: #fff; border: 1px solid #e2e7f0; border-radius: 1rem; padding: clamp(1.75rem, 5vw, 3rem); box-shadow: 0 1rem 3rem rgb(29 47 87 / 8%); }
-    h1 { margin: 0 0 1rem; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.1; }
-    p { margin: 0; color: #4b556b; font-size: 1.08rem; line-height: 1.65; }
-    nav { margin-top: 2rem; }
-    a { display: block; padding: 1rem 1.15rem; border-radius: .75rem; color: #fff; background: #2056c9; font-weight: 700; text-decoration: none; }
-    a:hover, a:focus-visible { background: #1745a7; }
+    body { margin: 0; padding: clamp(2.5rem, 10vw, 6rem) clamp(1rem, 5vw, 2rem) 2.5rem; }
+    main { max-width: 47rem; margin-inline: auto; }
+    h1 { margin: 0; font-size: clamp(1.875rem, 5.5vw, 3rem); line-height: 1.1; letter-spacing: -.035em; }
+    header p { margin: .75rem 0 0; color: #4b556b; line-height: 1.6; }
+    nav { display: grid; gap: .875rem; margin-top: clamp(1.75rem, 5vw, 2.5rem); }
+    .app {
+      display: grid;
+      gap: .75rem;
+      padding: clamp(1rem, 3vw, 1.5rem);
+      border: 1px solid #dfe5ef;
+      border-radius: 1rem;
+      background: #fff;
+      box-shadow: 0 .25rem .75rem rgb(29 47 87 / 4%);
+    }
+    h2 { margin: 0; font-size: 1.125rem; line-height: 1.4; }
+    .app-links { display: grid; gap: .5rem; margin: 0; padding: 0; list-style: none; }
+    .app-links a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: .75rem;
+      min-height: 3rem;
+      padding: .65rem .875rem;
+      border: 1px solid #dce5f3;
+      border-radius: .625rem;
+      color: #17458f;
+      background: #f7f9fd;
+      font-weight: 600;
+      line-height: 1.4;
+      text-decoration: none;
+    }
+    .app-links a::after {
+      content: "";
+      flex: 0 0 .45rem;
+      height: .45rem;
+      margin-inline-end: .15rem;
+      border: solid currentColor;
+      border-width: 0 1.5px 1.5px 0;
+      transform: rotate(-45deg);
+    }
+    .app-links a:hover { border-color: #b6caea; background: #edf3fd; text-decoration: underline; text-underline-offset: .2em; }
+    .app-links a:focus-visible { outline: 3px solid #2056c9; outline-offset: 2px; }
+    @media (min-width: 40rem) {
+      .app { grid-template-columns: minmax(8rem, 1fr) minmax(0, 2fr); gap: 1.25rem; }
+      h2 { padding-block-start: .7rem; }
+    }
   </style>
 </head>
 <body>
   <main>
-    <h1>Politiques de confidentialité</h1>
-    <p>Cette page regroupe les politiques de confidentialité des applications de Yassdev81.</p>
-    <nav aria-label="Politiques disponibles">
-      <a href="cartodo/">Politique de confidentialité de CarTodo</a>
-      <a href="spilletz/">Politique de confidentialité de Spilletz</a>
-    </nav>
-    <nav aria-label="Assistance des applications">
-      <a href="spilletz/support/">Assistance Spilletz (iOS)</a>
+    <header>
+      <h1>Politiques de confidentialité</h1>
+      <p>Applications de Yassdev81</p>
+    </header>
+    <nav aria-label="Documents des applications">
+      <section class="app" aria-labelledby="cartodo">
+        <h2 id="cartodo">CarTodo</h2>
+        <ul class="app-links" role="list">
+          <li><a href="cartodo/" aria-label="Politique de confidentialité de CarTodo">Politique de confidentialité</a></li>
+        </ul>
+      </section>
+      <section class="app" aria-labelledby="spilletz">
+        <h2 id="spilletz">Spilletz</h2>
+        <ul class="app-links" role="list">
+          <li><a href="spilletz/" aria-label="Politique de confidentialité de Spilletz">Politique de confidentialité</a></li>
+          <li><a href="spilletz/support/" aria-label="Assistance iOS de Spilletz">Assistance iOS</a></li>
+        </ul>
+      </section>
     </nav>
   </main>
 </body>
